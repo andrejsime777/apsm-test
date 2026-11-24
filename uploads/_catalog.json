@@ -1,0 +1,114 @@
+{
+  "savedAt": "2026-09-27T15:55:17.078Z",
+  "products": [
+    {
+      "id": 1,
+      "slug": "smart-kartichka",
+      "name": "SMART картичка",
+      "type": "plastic",
+      "price": "899.00",
+      "oldPrice": "1199.00",
+      "description": "Класична PVC SMART картичка со вграден NFC чип. Со едно допирање до телефон, ги споделувате вашите контакт информации, социјални мрежи, веб сајт и многу повеќе. Целосно персонализирана - дизајн, бои, лого и текст по ваш избор.",
+      "images": [
+        "/uploads/products/pvc_card.webp",
+        "/uploads/products/pvc.webp",
+        "/uploads/products/pvc.png",
+        "/uploads/products/pvc-back.png",
+        "/uploads/products/q.jpg"
+      ],
+      "shortDescription": "PVC картичка со NFC чип и QR код",
+      "features": [
+        "Плаќање при достава - без онлајн плаќање",
+        "Достава низ цела Северна Македонија за 3-5 дена",
+        "Бесплатни ажурирања на профилот во иднина"
+      ],
+      "badge": null,
+      "designer": "card",
+      "customizable": true,
+      "active": true,
+      "featured": true,
+      "sortOrder": 1,
+      "createdAt": "2026-09-27T02:02:46.197Z",
+      "updatedAt": "2026-09-27T02:02:46.197Z"
+    },
+    {
+      "id": 2,
+      "slug": "metalna-smart-kartichka",
+      "name": "Метална SMART Картичка",
+      "type": "metal",
+      "price": "1799.00",
+      "oldPrice": null,
+      "description": "Премиум метална SMART картичка изработена од брушен нерѓосувачки челик со гравирано лого. Издржлива, елегантна и препознатлива - вистински премиум статусен симбол со целата моќ на NFC технологијата.",
+      "images": [
+        "/uploads/products/metal_card.webp",
+        "/uploads/products/q-1.jpg"
+      ],
+      "shortDescription": "Премиум метал со гравирано лого",
+      "features": [
+        "Плаќање при достава - без онлајн плаќање",
+        "Достава низ цела Северна Македонија за 3-5 дена",
+        "Бесплатни ажурирања на профилот во иднина"
+      ],
+      "badge": null,
+      "designer": "metal-card",
+      "customizable": true,
+      "active": true,
+      "featured": true,
+      "sortOrder": 2,
+      "createdAt": "2026-09-27T02:02:46.200Z",
+      "updatedAt": "2026-09-27T02:02:46.200Z"
+    },
+    {
+      "id": 3,
+      "slug": "smart-stikeri",
+      "name": "SMART Стикери",
+      "type": "sticker",
+      "price": "149.00",
+      "oldPrice": "299.00",
+      "description": "Компактни NFC стикери кои можат да се залепат на телефон, лаптоп, витрина или производ. Идеални за брзо споделување на профил, мени, WiFi лозинка или промотивна страница со едно тапнување.",
+      "images": [
+        "/uploads/products/nfc_stickers.jpg"
+      ],
+      "shortDescription": "Круг, квадрат или заоблени форми",
+      "features": [
+        "Плаќање при достава - без онлајн плаќање",
+        "Достава низ цела Северна Македонија за 3-5 дена",
+        "Бесплатни ажурирања на профилот во иднина"
+      ],
+      "badge": null,
+      "designer": "sticker",
+      "customizable": true,
+      "active": true,
+      "featured": true,
+      "sortOrder": 3,
+      "createdAt": "2026-09-27T02:02:46.202Z",
+      "updatedAt": "2026-09-27T02:02:46.202Z"
+    },
+    {
+      "id": 4,
+      "slug": "smart-table-stand",
+      "name": "SMART Table Stand",
+      "type": "stand",
+      "price": "2499.00",
+      "oldPrice": "2999.00",
+      "description": "Елегантен акрилен NFC сталак за маса, идеален за реception, ресторани и канцеларии. Гостите тапнуваат со телефон и веднаш добиваат пристап до мени, контакт или дигитален профил на бизнисот.",
+      "images": [
+        "/uploads/products/nfc_stand.webp"
+      ],
+      "shortDescription": "Акрилен NFC сталак за маса",
+      "features": [
+        "Плаќање при достава - без онлајн плаќање",
+        "Достава низ цела Северна Македонија за 3-5 дена",
+        "Бесплатни ажурирања на профилот во иднина"
+      ],
+      "badge": null,
+      "designer": "stand",
+      "customizable": true,
+      "active": true,
+      "featured": true,
+      "sortOrder": 4,
+      "createdAt": "2026-09-27T02:02:46.203Z",
+      "updatedAt": "2026-09-27T02:02:46.203Z"
+    }
+  ]
+}
